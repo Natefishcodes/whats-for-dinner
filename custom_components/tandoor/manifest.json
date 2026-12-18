@@ -1,9 +1,9 @@
 {
   "domain": "tandoor",
   "name": "Tandoor Recipes",
+  "after_dependencies": ["frontend", "http"],
   "codeowners": ["@Natefishcodes"],
   "config_flow": true,
-  "after_dependencies": ["frontend", "http"],
   "documentation": "https://github.com/Natefishcodes/whats-for-dinner",
   "integration_type": "service",
   "iot_class": "local_polling",
